@@ -22,6 +22,8 @@ I'm a software engineer in Colombo, Sri Lanka. I work mostly in Flutter, Dart an
 
 <a href="https://vela-money.app"><img src="./assets/vela.svg" width="100%" alt="Vela Money. Every payment, in one place."></a>
 
+<p><a href="https://vela-money.app"><img src="./assets/screens/vela.webp" width="100%" alt="Vela Money app screens: balance, activity, bank alerts and spending by category"></a></p>
+
 **[Vela Money](https://vela-money.app)** is my expense tracker. It turns everyday payments into a clear monthly picture.
 
 - Budgets, bills, savings goals and debts in one place, in 42 currencies
@@ -47,6 +49,21 @@ I'm a software engineer in Colombo, Sri Lanka. I work mostly in Flutter, Dart an
 </p>
 
 ## Projects
+
+### J.A.R.V.I.S.
+
+<p><img src="./assets/jarvis.webp" width="100%" alt="The JARVIS desktop HUD: Dinsara asks it to open Spotify and set the volume, and it answers"></p>
+
+My personal AI assistant for Windows. Say "Hey Jarvis" and it listens, thinks and answers in a natural voice.
+
+- Opens apps and sites, controls volume and windows, searches the web and takes notes
+- Wake word and speech recognition run on the PC itself, with an optional lock to my voice
+- Can look through the webcam or at the screen when asked
+- Asks for confirmation before risky actions such as shutting down
+
+`Python` `Gemini` `faster-whisper` `Electron`
+
+### More projects
 
 <table>
 <tr>
@@ -75,11 +92,11 @@ A CNN trained on the FER2013 dataset, with a live webcam app. I work on the mode
 <td width="50%" valign="top">
 <p><img src="./assets/lionreel.svg" width="100%" alt="LionReel, automated pet video pipeline"></p>
 
-**LionReel Studio** · personal tool
+**[LionReel Studio](https://github.com/dinsara0611/lionreel-studio)** · personal tool
 
 Finds the best moments in licensed and original pet footage, crops to follow the animal, and prepares uploads for each platform.
 
-`Playwright` `Gemini` `Antigravity`
+`Python` `OpenCV` `SQLite` `Playwright`
 
 </td>
 <td width="50%" valign="top">
@@ -117,13 +134,42 @@ The company website, with an admin panel for its content and email notifications
 </tr>
 </table>
 
+## Screens
+
+<p><img src="./assets/screens/lionreel.webp" width="100%" alt="LionReel Studio dashboard"></p>
+
+**LionReel Studio** dashboard
+
+<table>
+<tr>
+<td width="50%" align="center">
+<p>
+<img src="https://github.com/user-attachments/assets/1df2032e-078a-4369-a003-fcd5f1af7295" width="48%" alt="Bus Lanka passenger map">
+<img src="https://github.com/user-attachments/assets/20fac7a0-fa63-47f6-be53-63e3cc9f8f69" width="48%" alt="Bus Lanka driver trip screen">
+</p>
+
+**Bus Lanka** passenger and driver
+
+</td>
+<td width="50%" align="center">
+<p>
+<img src="https://github.com/user-attachments/assets/2b15e24d-26d9-46eb-9abc-56f7dae605e1" width="48%" alt="Wira dashboard">
+<img src="https://github.com/user-attachments/assets/9a301327-b839-44b7-b723-cc0e87cbcc8b" width="48%" alt="Wira analytics and budget">
+</p>
+
+**Wira** dashboard and analytics
+
+</td>
+</tr>
+</table>
+
 ## Tools
 
 <p><img src="./assets/logos.svg" width="100%" alt="Moving row of tool logos"></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <img src="./assets/stack-light.svg" width="100%" alt="Mobile: Flutter, Dart, Android, Android Studio, FlutterFlow. Web: Next.js, React, WordPress, HTML, CSS, GSAP, Framer Motion. Backend and data: C#, Firebase, Supabase, PostgreSQL, SQLite, Neon, Cloudinary, Resend. AI and automation: Python, ML Kit, Gemini, Playwright, Make, Antigravity. Design and video: Figma, Canva, Blender, OBS Studio, CapCut, Veo 3. Ship: Git, GitHub, VS Code, Vercel, Render, Cloudflare.">
+  <img src="./assets/stack-light.svg" width="100%" alt="Mobile: Flutter, Dart, Android, Android Studio, FlutterFlow. Web: Next.js, React, WordPress, HTML, CSS, GSAP, Framer Motion, JavaScript, Electron. Backend and data: C#, Firebase, Supabase, PostgreSQL, SQLite, Neon, Cloudinary, Resend. AI and automation: Python, ML Kit, Gemini, OpenCV, Playwright, Make, Antigravity. Design and video: Figma, Canva, Blender, OBS Studio, CapCut, Veo 3. Ship: Git, GitHub, VS Code, Vercel, Render, Cloudflare.">
 </picture>
 
 ## Experience
