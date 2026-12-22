@@ -8,12 +8,28 @@
   <a href="https://www.facebook.com/dinsara.semitha/"><img src="./assets/btn-facebook.svg" height="38" alt="Facebook"></a>
 </p>
 
-<p><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/status-dark.svg">
-  <img src="./assets/status-light.svg" width="100%" alt="Open to work: internships and freelance. Co-founder and CTO at Lynex Digital. BSc Software Engineering at NSBM, third year. Colombo, Sri Lanka.">
-</picture></p>
+<table>
+<tr>
+<td width="25%" align="center">
+<br><img src="./assets/tile-views.svg" width="216" alt=""><br><br>
+<img src="https://komarev.com/ghpvc/?username=dinsara0611&style=for-the-badge&color=2340e8&label=Profile+views" alt="Profile views"><br><br>
+</td>
+<td width="25%" align="center">
+<br><img src="./assets/tile-open.svg" width="216" alt=""><br><br>
+<img src="./assets/tag-open.svg" alt="Status: available for work"><br><br>
+</td>
+<td width="25%" align="center">
+<br><img src="./assets/tile-uni.svg" width="216" alt=""><br><br>
+<img src="./assets/tag-uni.svg" alt="NSBM Green University, third year"><br><br>
+</td>
+<td width="25%" align="center">
+<br><img src="./assets/tile-place.svg" width="216" alt=""><br><br>
+<img src="./assets/tag-place.svg" alt="Based in Colombo, Sri Lanka"><br><br>
+</td>
+</tr>
+</table>
 
-I'm a software engineer in Colombo, Sri Lanka. I work mostly in Flutter, Dart and Firebase, and I design the interfaces I build. I'm in the third year of a BSc (Hons) in Software Engineering at NSBM Green University, and I'm co-founder and CTO of [Lynex Digital](https://lynexhq.com).
+I'm a software engineer in Colombo, Sri Lanka. I work mostly in Flutter, Dart and Firebase, and I design the interfaces I build. I'm in the third year of a BSc (Hons) in Software Engineering at NSBM Green University, and I'm co-founder and CTO of [Lynex Digital](https://lynexhq.com). Open to internships, collaborations and freelance work.
 
 ## Now building
 
@@ -30,8 +46,6 @@ I'm a software engineer in Colombo, Sri Lanka. I work mostly in Flutter, Dart an
 **[Try it in your browser](https://vela-money.app)**. The Android app is on its way to Google Play.
 
 ## GitHub activity
-
-<p align="center"><img src="https://komarev.com/ghpvc/?username=dinsara0611&style=for-the-badge&color=2340e8&label=Profile+views" height="28" alt="Profile views"></p>
 
 <p>
 <picture>
