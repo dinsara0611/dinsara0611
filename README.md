@@ -35,7 +35,7 @@ I'm a software engineer in Colombo, Sri Lanka. I work mostly in Flutter, Dart an
 
 <a href="https://vela-money.app"><img src="./assets/vela.svg" width="100%" alt="Vela Money. Every payment, in one place."></a>
 
-<p><a href="https://vela-money.app"><img src="./assets/screens/vela.webp" width="100%" alt="Vela Money app screens: balance, activity, bank alerts and spending by category"></a></p>
+<p><a href="https://vela-money.app"><img src="./assets/shot-vela.webp" width="100%" alt="Vela Money app screens: balance, activity, bank alerts and spending by category"></a></p>
 
 **[Vela Money](https://vela-money.app)** is my expense tracker. It turns everyday payments into a clear monthly picture.
 
@@ -124,30 +124,13 @@ Turns a photo of a device into a framing blueprint where every part keeps its tr
 </tr>
 </table>
 
-<table>
-<tr>
-<td width="25%" align="center">
-<img src="https://github.com/user-attachments/assets/1df2032e-078a-4369-a003-fcd5f1af7295" width="100%" alt="Bus Lanka passenger">
-<br><sub>Bus Lanka passenger</sub>
-</td>
-<td width="25%" align="center">
-<img src="https://github.com/user-attachments/assets/20fac7a0-fa63-47f6-be53-63e3cc9f8f69" width="100%" alt="Bus Lanka driver">
-<br><sub>Bus Lanka driver</sub>
-</td>
-<td width="25%" align="center">
-<img src="https://github.com/user-attachments/assets/2b15e24d-26d9-46eb-9abc-56f7dae605e1" width="100%" alt="Wira dashboard">
-<br><sub>Wira dashboard</sub>
-</td>
-<td width="25%" align="center">
-<img src="https://github.com/user-attachments/assets/9a301327-b839-44b7-b723-cc0e87cbcc8b" width="100%" alt="Wira analytics">
-<br><sub>Wira analytics</sub>
-</td>
-</tr>
-</table>
+<p><a href="https://github.com/theekshana-git/BusLanka---Smart-Transport-Tracker"><img src="./assets/shot-buslanka.svg" width="100%" alt="Bus Lanka: every bus, live on the map. Passenger and driver screens"></a></p>
+
+<p><a href="https://github.com/theekshana-git/Smart-Expense-Intelligence-App"><img src="./assets/shot-wira.svg" width="100%" alt="Wira: scan it, know it. Dashboard, smart extract and analytics screens"></a></p>
 
 ### AI and automation
 
-<p><img src="./assets/jarvis.webp" width="100%" alt="The JARVIS desktop HUD: Dinsara asks it to open Spotify and set the volume, and it answers"></p>
+<p><img src="./assets/shot-jarvis.webp" width="100%" alt="The JARVIS desktop HUD: Dinsara asks it to open Spotify and set the volume, and it answers"></p>
 
 **J.A.R.V.I.S.** · personal project
 
@@ -187,8 +170,7 @@ A CNN trained on FER2013 with a live webcam app. I work on the model and the tra
 </tr>
 </table>
 
-<p align="center"><a href="https://github.com/dinsara0611/lionreel-studio"><img src="./assets/screens/lionreel.webp" width="100%" alt="LionReel Studio dashboard"></a>
-<br><sub>LionReel Studio dashboard</sub></p>
+<p><a href="https://github.com/dinsara0611/lionreel-studio"><img src="./assets/shot-lionreel.svg" width="100%" alt="LionReel Studio: from raw clips to ready Shorts. Dashboard and editor"></a></p>
 
 ### Web and full stack
 
@@ -247,18 +229,10 @@ Metering and billing for electricity, water and gas. I built meter reading entry
 </tr>
 </table>
 
-<table>
-<tr>
-<td width="50%" align="center">
-<a href="https://lynexhq.com"><img src="./assets/screens/lynex.webp" width="100%" alt="Lynex Digital home page"></a>
-<br><sub>Lynex Digital home page</sub>
-</td>
-<td width="50%" align="center">
-<img src="https://github.com/user-attachments/assets/b4e5ded6-8684-4378-b2ca-42ae6eec7a78" width="100%" alt="UtilityONE dashboard">
-<br><sub>UtilityONE dashboard with sample data</sub>
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://lynexhq.com"><img src="./assets/shot-lynex.svg" width="49%" alt="Lynex Digital website"></a>
+  <a href="https://github.com/theekshana-git/UtilityManagementSystem"><img src="./assets/shot-utility.svg" width="49%" alt="UtilityONE dashboard with sample data"></a>
+</p>
 
 **More coursework:** [SaveNServe](https://github.com/theekshana-git/SaveNServe) in C#, where I built inventory control, and [Car Rental](https://github.com/thihanf/Car-Rental), where I built the car details page.
 
