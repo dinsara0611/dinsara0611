@@ -1,186 +1,137 @@
+<p><img src="./assets/header.svg" width="100%" alt="Dinsara Semitha. I build Flutter and Firebase apps, Next.js web platforms, AI video pipelines, brands and interfaces."></p>
 
-<div align="center">
+<p>
+  <a href="mailto:dinsarasemitha06@gmail.com"><img src="./assets/btn-email.svg" height="38" alt="Email me"></a>
+  <a href="https://www.linkedin.com/in/dinsara-semitha-6a310027b/"><img src="./assets/btn-linkedin.svg" height="38" alt="LinkedIn"></a>
+  <a href="https://lynexhq.com"><img src="./assets/btn-lynex.svg" height="38" alt="Lynex Digital"></a>
+  <a href="https://www.fiverr.com/s/8zkvwdV"><img src="./assets/btn-fiverr.svg" height="38" alt="Fiverr"></a>
+  <a href="https://www.facebook.com/dinsara.semitha/"><img src="./assets/btn-facebook.svg" height="38" alt="Facebook"></a>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=180&section=header&text=Dinsara%20Semitha&fontSize=52&fontAlignY=40&desc=Software%20Engineer%20%7C%20Mobile%20Developer%20%7C%20Sri%20Lanka&descAlignY=62&descSize=16&fontColor=ffffff" width="100%"/>
+<p>
+  <img src="https://komarev.com/ghpvc/?username=dinsara0611&style=for-the-badge&color=2340e8&label=Profile+views" height="28" alt="Profile views">
+  <img src="./assets/badge-status.svg" height="28" alt="Status: open to work">
+  <img src="./assets/badge-uni.svg" height="28" alt="NSBM, software engineering">
+</p>
 
-<br/>
+I'm a software engineer in Colombo, Sri Lanka. I work mostly in Flutter, Dart and Firebase, and I design the interfaces I build. I'm in the third year of a BSc (Hons) in Software Engineering at NSBM Green University, and I'm co-founder and CTO of [Lynex Digital](https://lynexhq.com).
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=600&lines=Flutter+%26+Dart+Mobile+Developer;Firebase+Architecture+Expert;On-Device+AI+%26+ML+Kit+Specialist;AI-Driven+Content+Pipeline+Builder;BSc+Software+Engineering+%40+NSBM)](https://git.io/typing-svg)
+**Open to internships, collaborations and freelance work.**
 
-<br/>
+## Now building
 
-<a href="mailto:dinsarasemitha06@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>&nbsp;
-<a href="https://www.linkedin.com/in/dinsara-semitha-6a310027b/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>&nbsp;
-<a href="https://github.com/dinsara0611"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>&nbsp;
-<a href="https://www.fiverr.com/s/8zkvwdV"><img src="https://img.shields.io/badge/Fiverr-1DBF73?style=flat-square&logo=fiverr&logoColor=white"/></a>&nbsp;
-<a href="https://www.facebook.com/dinsara.semitha/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white"/></a>
+<a href="https://vela-money.app"><img src="./assets/vela.svg" width="100%" alt="Vela Money. Every payment, in one place."></a>
 
-<br/><br/>
+**[Vela Money](https://vela-money.app)** is my expense tracker. It turns everyday payments into a clear monthly picture.
 
-![Profile Views](https://komarev.com/ghpvc/?username=dinsara0611&style=flat-square&color=7c3aed&label=Profile+Views)&nbsp;
-![Status](https://img.shields.io/badge/Status-Available%20for%20Work-22c55e?style=flat-square)&nbsp;
-![University](https://img.shields.io/badge/NSBM-Green%20University-16a34a?style=flat-square&logo=google-scholar&logoColor=white)
+- Budgets, bills, savings goals and debts in one place, in 42 currencies
+- On Android, reads bank alerts and fills in the payment for you to confirm
+- Vela AI answers questions about your own entries, only when you ask
 
-</div>
+**[Try it in your browser](https://vela-money.app)**. The Android app is on its way to Google Play.
 
-<br/>
+## GitHub activity
 
----
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=dinsara0611&hide_border=true&card_width=846&card_height=210&border_radius=16&background=1c222c&ring=8e9dff&fire=ffc93c&currStreakLabel=8e9dff&currStreakNum=f0f6fc&sideNums=f0f6fc&sideLabels=9198a1&dates=9198a1&stroke=3a4250">
+  <img src="https://streak-stats.demolab.com/?user=dinsara0611&hide_border=true&card_width=846&card_height=210&border_radius=16&background=eef0f6&ring=2340e8&fire=ffb000&currStreakLabel=2340e8&currStreakNum=14204f&sideNums=14204f&sideLabels=59636e&dates=59636e&stroke=c9cee0" width="100%" alt="Total contributions, current streak and longest streak">
+</picture>
+</p>
 
-## 🧑‍💻 About Me
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=dinsara0611&hide_border=true&custom_title=Contributions%20in%20the%20last%2031%20days&area=true&radius=16&height=320&bg_color=1c222c&color=9198a1&title_color=f0f6fc&line=8e9dff&point=ffc93c&area_color=8e9dff">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=dinsara0611&hide_border=true&custom_title=Contributions%20in%20the%20last%2031%20days&area=true&radius=16&height=320&bg_color=eef0f6&color=59636e&title_color=14204f&line=2340e8&point=ffb000&area_color=2340e8" width="100%" alt="Contribution graph for the last 31 days">
+</picture>
+</p>
 
-```yaml
-name        : Dinsara Semitha
-age         : 19
-role        : Software Engineer · Mobile App Developer
-university  : NSBM Green University, Sri Lanka
-year        : 3rd Year — BSc Software Engineering
-location    : Colombo / Meegoda, Sri Lanka
-
-specializes :
-  - Flutter & Dart mobile development
-  - On-device AI & OCR via Google ML Kit
-  - Real-time Firebase architectures
-  - AI-driven content pipelines
-
-interests   :
-  - Custom PC building (ASUS & AMD)
-  - Gaming — Rocket League & Action-Adventure
-  - Content channels — LionTen LK · LionReel · LionTunes
-
-open_to     : Internships · Collaborations · Freelance
-```
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### 📱 Mobile Development
-
-[![Skills](https://skillicons.dev/icons?i=flutter,dart,androidstudio&theme=dark)](https://skillicons.dev)
-
-### 🔥 Backend & Databases
-
-[![Skills](https://skillicons.dev/icons?i=firebase,sqlite,postgres&theme=dark)](https://skillicons.dev)
-
-### 🎨 Design & Tools
-
-[![Skills](https://skillicons.dev/icons?i=figma,vscode,wordpress,html,css,git,github&theme=dark)](https://skillicons.dev)
-
-</div>
-
----
-
-## 🚀 Featured Projects
+## Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
+<p><img src="./assets/teardownframe.svg" width="100%" alt="TeardownFrame, device teardown blueprints"></p>
 
-### 🚌 Bus Lanka
+**TeardownFrame** · final year project
 
-> Smart Public Transit Platform
+Turns a photo of an electronic device into a blueprint for framing its parts. Parts can be rearranged, and each one keeps its true size.
 
-Three-module mobile app for **Admins**, **Drivers** and **Passengers** with real-time tracking and Firebase architecture across Sri Lanka.
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-
-> 🧑‍💼 Role: **Lead Developer**
+`FlutterFlow` `Figma`
 
 </td>
 <td width="50%" valign="top">
+<p><img src="./assets/faces.svg" width="100%" alt="Facial expression recognition from a live webcam"></p>
 
-### 💰 Wira App
+**Facial expression recognition** · team coursework
 
-> Smart Expense Intelligence
+A CNN trained on the FER2013 dataset, with a live webcam app. I work on the model and training.
 
-Offline-first expense tracker with a **Behavioral Insights Engine** and automated OCR receipt scanning via Google ML Kit.
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![ML Kit](https://img.shields.io/badge/ML_Kit-4285F4?style=flat-square&logo=google&logoColor=white)
-
-> 🧑‍💼 Role: **Developer / Architect**
+`Python` `CNN`
 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
+<p><img src="./assets/lionreel.svg" width="100%" alt="LionReel, automated pet video pipeline"></p>
 
-### 🎨 Digital Branding — Mustard Seeds International
+**LionReel Studio** · personal tool
 
-> Web Design & Brand Identity
+Finds the best moments in licensed and original pet footage, crops to follow the animal, and prepares uploads for each platform.
 
-Production-ready web templates and custom logo/branding assets during a specialized internship. Delivered cohesive design systems that improved client visual identity.
+`Playwright` `Gemini` `Antigravity`
 
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+</td>
+<td width="50%" valign="top">
+<p><img src="./assets/buslanka.svg" width="100%" alt="Bus Lanka, live public transit tracking"></p>
 
-> 🧑‍💼 Role: **Web Design Trainee Intern**
+**[Bus Lanka](https://github.com/theekshana-git/BusLanka---Smart-Transport-Tracker)** · team project, lead developer
+
+Public transit platform with separate modules for admins, drivers and passengers, and real-time bus tracking.
+
+`Flutter` `Dart` `Firebase`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<p><img src="./assets/wira.svg" width="100%" alt="Wira, offline expense tracker"></p>
+
+**[Wira](https://github.com/theekshana-git/Smart-Expense-Intelligence-App)** · team project
+
+Scans receipts and logs expenses on the phone itself, so it works offline and the data stays on the device.
+
+`Flutter` `Dart` `SQLite` `ML Kit`
+
+</td>
+<td width="50%" valign="top">
+<p><img src="./assets/lynexsite.svg" width="100%" alt="Lynex Digital, company website and admin panel"></p>
+
+**[Lynex Digital](https://lynexhq.com)** · co-founder and CTO
+
+The company website, with an admin panel for its content and email notifications for new messages.
+
+`Next.js` `React` `Supabase` `Resend`
 
 </td>
 </tr>
 </table>
 
----
+## Tools
 
-## 💼 Experience
+<p><img src="./assets/logos.svg" width="100%" alt="Moving row of tool logos"></p>
 
-```
-┌─────────────────────────────────────────────────────────────────┐
-│  Web Design Trainee Intern                         [ 2024 ]     │
-│  Mustard Seeds International                                     │
-│  ├── Developed production-ready web templates using WordPress    │
-│  └── Designed custom branding assets & logos for clients        │
-├─────────────────────────────────────────────────────────────────┤
-│  Digital Content & Asset Creator                  [ Ongoing ]   │
-│  Freelance — LionTen LK · LionReel · LionTunes                  │
-│  ├── AI-generated assets on Adobe Stock & Wirestock             │
-│  ├── Manage branding, automation & strategy for 3 channels      │
-│  └── Tools: Make · CapCut · OBS Studio · Google Veo 3           │
-├─────────────────────────────────────────────────────────────────┤
-│  BSc Software Engineering — 3rd Year              [ Present ]   │
-│  NSBM Green University, Sri Lanka                               │
-│  ├── Focus: Mobile systems & distributed architecture           │
-│  └── Projects: Bus Lanka · Wira App                             │
-└─────────────────────────────────────────────────────────────────┘
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <img src="./assets/stack-light.svg" width="100%" alt="Mobile: Flutter, Dart, Android, Android Studio, FlutterFlow. Web: Next.js, React, WordPress, HTML, CSS, GSAP, Framer Motion. Backend and data: C#, Firebase, Supabase, PostgreSQL, SQLite, Neon, Cloudinary, Resend. AI and automation: Python, ML Kit, Gemini, Playwright, Make, Antigravity. Design and video: Figma, Canva, Blender, OBS Studio, CapCut, Veo 3. Ship: Git, GitHub, VS Code, Vercel, Render, Cloudflare.">
+</picture>
 
----
+## Experience
 
-## 📊 GitHub Stats
+| Role | Where | When |
+| :-- | :-- | :-- |
+| **Co-founder and CTO** | [Lynex Digital](https://lynexhq.com), Colombo | Present |
+| **Designer and video creator** | Freelance, plus my channels LionTen LK, LionReel and LionTunes | Present |
+| **Web design intern** | Mustard Seeds International | 2024 |
 
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=dinsara0611&theme=tokyonight&hide_border=true&background=0d1117&ring=7c3aed&fire=a78bfa&currStreakLabel=7c3aed&sideLabels=94a3b8&dates=475569)](https://git.io/streak-stats)
-
-<br/>
-
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=dinsara0611&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=a78bfa&line=7c3aed&point=f9a8d4&area=true&area_color=7c3aed" width="100%"/>
-
-</div>
-
----
-
-<div align="center">
-
-### 🤝 Open to Work — Let's Connect
-
-[![Email](https://img.shields.io/badge/Email%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dinsarasemitha06@gmail.com)&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dinsara-semitha-6a310027b/)&nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dinsara0611)
-
-<br/>
-
-> *"Build it functional, make it clean, and always optimize the user experience."*
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
-
-</div>
+<a href="mailto:dinsarasemitha06@gmail.com"><img src="./assets/footer.svg" width="100%" alt="Let's build something. Email dinsarasemitha06@gmail.com"></a>
