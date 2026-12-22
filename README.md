@@ -8,11 +8,26 @@
   <a href="https://www.facebook.com/dinsara.semitha/"><img src="./assets/btn-facebook.svg" height="38" alt="Facebook"></a>
 </p>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=dinsara0611&style=for-the-badge&color=2340e8&label=Profile+views" height="28" alt="Profile views">
-  <img src="./assets/badge-status.svg" height="28" alt="Status: open to work">
-  <img src="./assets/badge-uni.svg" height="28" alt="NSBM, software engineering">
-</p>
+<table>
+<tr>
+<td width="25%" align="center" valign="top">
+<img src="./assets/stat-views.svg" width="60" alt=""><br><br>
+<img src="https://komarev.com/ghpvc/?username=dinsara0611&style=for-the-badge&color=2340e8&label=Profile+views" alt="Profile views">
+</td>
+<td width="25%" align="center" valign="top">
+<img src="./assets/stat-open.svg" width="60" alt=""><br><br>
+<img src="./assets/badge-status.svg" alt="Status: open to work">
+</td>
+<td width="25%" align="center" valign="top">
+<img src="./assets/stat-uni.svg" width="60" alt=""><br><br>
+<img src="./assets/badge-uni.svg" alt="NSBM Green University, third year">
+</td>
+<td width="25%" align="center" valign="top">
+<img src="./assets/stat-place.svg" width="60" alt=""><br><br>
+<img src="./assets/badge-place.svg" alt="Colombo, Sri Lanka">
+</td>
+</tr>
+</table>
 
 I'm a software engineer in Colombo, Sri Lanka. I work mostly in Flutter, Dart and Firebase, and I design the interfaces I build. I'm in the third year of a BSc (Hons) in Software Engineering at NSBM Green University, and I'm co-founder and CTO of [Lynex Digital](https://lynexhq.com).
 
@@ -172,12 +187,11 @@ The company website, with an admin panel for its content and email notifications
   <img src="./assets/stack-light.svg" width="100%" alt="Mobile: Flutter, Dart, Android, Android Studio, FlutterFlow. Web: Next.js, React, WordPress, HTML, CSS, GSAP, Framer Motion, JavaScript, Electron. Backend and data: C#, Firebase, Supabase, PostgreSQL, SQLite, Neon, Cloudinary, Resend. AI and automation: Python, ML Kit, Gemini, OpenCV, Playwright, Make, Antigravity. Design and video: Figma, Canva, Blender, OBS Studio, CapCut, Veo 3. Ship: Git, GitHub, VS Code, Vercel, Render, Cloudflare.">
 </picture>
 
-## Experience
+## Experience and education
 
-| Role | Where | When |
-| :-- | :-- | :-- |
-| **Co-founder and CTO** | [Lynex Digital](https://lynexhq.com), Colombo | Present |
-| **Designer and video creator** | Freelance, plus my channels LionTen LK, LionReel and LionTunes | Present |
-| **Web design intern** | Mustard Seeds International | 2024 |
+<p><a href="https://lynexhq.com"><img src="./assets/exp-lynex.svg" width="100%" alt="Co-founder and CTO at Lynex Digital, Colombo. Present."></a></p>
+<p><a href="https://www.fiverr.com/s/8zkvwdV"><img src="./assets/exp-freelance.svg" width="100%" alt="Freelance designer and video creator, with the channels LionTen LK, LionReel and LionTunes. Present."></a></p>
+<p><img src="./assets/exp-nsbm.svg" width="100%" alt="BSc (Hons) Software Engineering at NSBM Green University. Third year, studying now."></p>
+<p><img src="./assets/exp-mustard.svg" width="100%" alt="Web design intern at Mustard Seeds International, 2024. WordPress, logos and brand design."></p>
 
 <a href="mailto:dinsarasemitha06@gmail.com"><img src="./assets/footer.svg" width="100%" alt="Let's build something. Email dinsarasemitha06@gmail.com"></a>
