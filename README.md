@@ -21,7 +21,7 @@ I'm a software engineer in Colombo, Sri Lanka. I work mostly in Flutter, Dart an
 
 <a href="https://vela-money.app"><img src="./assets/vela.svg" width="100%" alt="Vela Money. Every payment, in one place."></a>
 
-<p><a href="https://vela-money.app"><img src="./assets/shot-vela.webp" width="100%" alt="Vela Money app screens: balance, activity, bank alerts and spending by category"></a></p>
+<p><a href="https://vela-money.app"><img src="./assets/shot-vela.svg" width="100%" alt="Vela Money: home balance, activity list and savings goals on three phones (sample data)"></a></p>
 
 **[Vela Money](https://vela-money.app)** is my expense tracker. It turns everyday payments into a clear monthly picture.
 
